@@ -1,16 +1,6 @@
 Here are some brief notes on how the server paradigm could be evolved and made easier to use.
 
-## Randomly chosen server defaults
-
-Lighthouse currently has vinumeris.com hard coded as a default suggested server, and the email address that pops up afterwards is also hard coded. This was put in just before beta in response to comments that it wasn't obvious what to do after creating a project. Although the FAQ/User Guide does discuss all this, people who are just playing around won't read it.
-
-Now we have another server (run by Joe Schmid), we face the issue that most people will just accept the defaults. Therefore our next move should be:
-
-*Have a list of servers in the client and randomly pick one for newly created projects*
-
-It just means having a list of {server name, email address for submission, maybe policy string too}. For bonus points we could also pin the SSL key, to reduce reliance on the PKI.
-
-This is a very easy and simple update.
+## Randomly chosen server defaults (DONE in v23, first post-beta update)
 
 ## HTTP upload to servers
 
