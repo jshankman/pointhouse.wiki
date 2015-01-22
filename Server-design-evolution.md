@@ -1,8 +1,10 @@
 Here are some brief notes on how the server paradigm could be evolved and made easier to use.
 
-## Randomly chosen server defaults (DONE in v23, first post-beta update)
+### Randomly chosen server defaults
 
-## HTTP upload to servers
+DONE in v23, first post-beta update
+
+### HTTP upload to servers
 
 The most obvious upgrade is to eliminate the need to attach a file to an email and send it, which feels a bit old fashioned. There are various reasons why it's currently done this way and we'd need to solve them all before switching to HTTP upload:
 
@@ -13,7 +15,7 @@ The most obvious upgrade is to eliminate the need to attach a file to an email a
 
 After fixing all this and switching to direct server upload, there would still be a hand maintained/hard coded server list.
 
-## Automatic server discovery
+### Automatic server discovery
 
 Currently the process for running a server is: set one up, email Mike, he includes you in the list if you aren't obvious dodgy. The next step is to automate this. It means solving the following issues:
 
@@ -22,7 +24,7 @@ Currently the process for running a server is: set one up, email Mike, he includ
 3. Servers would need an addr-like mechanism to advertise themselves in a peer to peer manner. The client's hard coded list then becomes a list of seed nodes which are used to fetch info about other servers. So it'd have to be designed and built. This is how Bitcoin does it, though it's susceptible to flooding and sybil attacks. Someone could run one server and give it 10,000 names and suddenly he's always being picked for every project upload. We already require SSL though, and it's easy to use CA certs to impose some basic cost on creating multiple identities, so this might be a good enough deterrent. DNS names cost money if you ensure they aren't all free subdomains. Fancier schemes like Bitcoin proof of sacrifice or anonymous passports could be considered too.
 4. The client needs to check that the server is actually online and usable, when the project is created. Bitcoin addr broadcasts are often full of junk. This is [issue 107](https://github.com/vinumeris/lighthouse/issues/107).
 
-## Remove the CA cert requirement
+### Remove the CA cert requirement
 
 Let's imagine we don't use CA certs as a simple anti-sybil measure. Then we can allow servers to create a self signed SSL cert, and pin the key in the project file. This makes running a server easier to set up. 
 
