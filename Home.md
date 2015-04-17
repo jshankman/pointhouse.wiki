@@ -1,9 +1,10 @@
-Welcome to the Lighthouse wiki!
+Welcome to the Pointhouse wiki!     
+Pointhouse is a fork of Vinumeris' Lighthouse application that runs on the PointCoin network.   
 
 # Technical design notes
 
-The [Lighthouse design document](https://github.com/vinumeris/lighthouse/blob/master/docs/Design%20doc.md) goes into a lot of detail about how the overall design works. This document addresses the most frequent questions about the design, but if you would like to learn more about the rationale, please start there.
+The [Pointhouse design document](https://github.com/jshankman/pointhouse/blob/master/docs/Design%20doc.md) goes into a lot of detail about how the overall design works. This document addresses the most frequent questions about the design, but if you would like to learn more about the rationale, please start there.
 
-* [Why does Lighthouse use servers instead of a distributed hash table?](https://github.com/vinumeris/lighthouse/wiki/Why-no-DHT)
+* [Why does Pointhouse use servers instead of a distributed hash table?](https://github.com/jshankman/pointhouse/wiki/Why-no-DHT)
 
-* [Server design evolution](https://github.com/vinumeris/lighthouse/wiki/Server-design-evolution)
+* [Server design evolution](https://github.com/jshankman/pointhouse/wiki/Server-design-evolution)
