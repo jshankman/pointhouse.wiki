@@ -27,4 +27,4 @@ Send your newly create pledge file to me at jes3cu@virginia.edu with the subject
 In the event that the pizza party funding is successful, I'll notify everyone that participated via email. 
 
 ## Questions?
-IF you have any questions or concerns about this process, please email me at jes3cu@virginia.edu
+If you have any questions or concerns about this process, please email me at jes3cu@virginia.edu
